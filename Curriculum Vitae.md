@@ -14,7 +14,7 @@ nav-menu: true
 		<header class="major">
 			<h2>En français...</h2>
 		</header>
-		<a href="/ProPortfolio/CV/CV_fr.pdf" class="button download icon fa-download">Download</a>
+		<a href="{{ "CV/CV_fr.pdf" | relative_url }}" class="button download icon fa-download">Download</a>
 	</div>
 </section>
 
@@ -24,7 +24,7 @@ nav-menu: true
 			<h2>And in English...</h2>
 		</header>
 		<p> Warning : Slightly Outdated </p>
-		<a href="/ProPortfolio/CV/CV_en.pdf" class="button icon fa-download">Download</a>
+		<a href="{{ "CV/CV_en.pdf" | relative_url }}" class="button icon fa-download">Download</a>
 	</div>
 </section>
 

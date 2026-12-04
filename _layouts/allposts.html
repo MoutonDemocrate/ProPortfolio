@@ -20,7 +20,7 @@
             <h1>{{ post.title }}</h1>
           </header>
           {% if post.image %}
-            <span class="image main"><img src="{{ site.baseurl }}/{{ post.image }}" alt="" /></span>
+            <span class="image main"><img src="{{ post.image | relative_url }}" alt="" /></span>
           {% endif %}
           {% if post.date %}
             <p>{{ post.date }}</p>
