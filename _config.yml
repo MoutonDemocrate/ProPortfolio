@@ -1,21 +1,21 @@
 # site settings
 title: Laérian Bontinck
 subtitle: Software Engineering
-email: laerian.bontinck@etu.inp-n7.fr
-description: I am currently looking for an internship ! Please contact me if my profile fits your needs.
-  
+email: laerian.bontinck@gmail.com
+description: Looking for a full-time software engineering position in or near Toulouse, France.
+
 baseurl: # the subpath of your site, e.g. /blog
 url: https://laerian.com # the base hostname & protocol for your site
 author: Laérian Bontinck
 street_address:
 city: Toulouse
 state: Occitanie
-zip_code: 31400
+zip_code: 31100
 country: France
-phone: +31 7 82 66 74 76
+phone: +33 7 82 66 74 76
 
 # homepage tiles
-tiles-source: all # accepts "posts" or "pages" or all
+tiles-source: posts # accepts "posts" or "pages" or all
 tiles-count: 12
 
 # social settings (key must match name of font awesome icon)
@@ -26,7 +26,7 @@ socials:
   GitHub: https://github.com/moutondemocrate
   GitLab:
   Instagram:
-  LinkedIn:
+  LinkedIn: https://www.linkedin.com/in/la%C3%A9rian/
   Twitter:
   Facebook:
   Slack:
@@ -39,6 +39,11 @@ sass:
 
 exclude:
 - "*.gemspec"
+- AGENTS.md
 - LICENSE.md
 - CONTRIBUTING.md
-- README.md 
+- README.md
+# CV sources: only the exported PDFs need to be published
+- CV/pdfify.sh
+- "CV/*.svg"
+- "CV/*.typ" 

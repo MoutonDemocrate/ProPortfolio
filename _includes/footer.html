@@ -2,24 +2,14 @@
 <section id="contact">
 	<div class="inner">
 		<section>
-			<form action="https://formspree.io/{{ site.email }}" method="POST">
-				<div class="field half first">
-					<label for="name">Name</label>
-					<input type="text" name="name" id="name" />
-				</div>
-				<div class="field half">
-					<label for="email">Email</label>
-					<input type="text" name="_replyto" id="email" />
-				</div>
-				<div class="field">
-					<label for="message">Message</label>
-					<textarea name="message" id="message" rows="6"></textarea>
-				</div>
-				<ul class="actions">
-					<li><input type="submit" value="Send Message" class="special" /></li>
-					<li><input type="reset" value="Clear" /></li>
-				</ul>
-			</form>
+			<header class="major">
+				<h2>Get in touch</h2>
+			</header>
+			<p>I am looking for a full-time software engineering position in or near Toulouse. Email is the surest way to reach me — I read and answer everything.</p>
+			<ul class="actions">
+				<li><a href="mailto:{{ site.email }}" class="button special icon fa-envelope">Email me</a></li>
+				<li><a href="{{ "/Curriculum Vitae.html" | relative_url }}" class="button">My CV</a></li>
+			</ul>
 		</section>
 		<section class="split">
 			<section>

@@ -17,14 +17,15 @@
 		        <li><a href="{{ "/" | relative_url }}">{{ page.title }}</a></li>
 	    	{% endif %}
 		{% endfor %}
-		{% for page in site.html_pages %}
-		    {% if page.layout != "home" and page.nav-menu == true %}
+		{% assign navpages = site.html_pages | where_exp: "item", "item.nav-menu == true" | sort: "nav-order" %}
+		{% for page in navpages %}
+		    {% if page.layout != "home" %}
 		        <li><a href="{{ page.url | relative_url }}">{{ page.title }}</a></li>
 		    {% endif %}
 		{% endfor %}
 	</ul>
 	<ul class="actions vertical">
-		<li><a href="/#one" class="button special fit">Get Started</a></li>
-		<li><a href="#contact" class="button fit">Contact Me</a></li>
+		<li><a href="{{ "/#one" | relative_url }}" class="button special fit">My work</a></li>
+		<li><a href="#contact" class="button fit">Contact me</a></li>
 	</ul>
 </nav>

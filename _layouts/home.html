@@ -21,7 +21,7 @@
             <div class="content">
                 <p style="text-transform: uppercase;">{{ site.description }}</p>
                 <ul class="actions">
-                    <li><a href="#one" class="button next scrolly">Get Started</a></li>
+                    <li><a href="#one" class="button next scrolly">See my work</a></li>
                 </ul>
             </div>
             <!-- <p>My name is Laérian Bontinck, and I'm a </p> -->
@@ -42,7 +42,8 @@
                 </header>
                 <p>{{ content }}</p>
                 <ul class="actions">
-                    <li><a href="about_me.html" class="button next">About Me</a></li>
+                    <li><a href="{{ "/about_me.html" | relative_url }}" class="button next">About me</a></li>
+                    <li><a href="{{ "/Curriculum Vitae.html" | relative_url }}" class="button">My CV</a></li>
                 </ul>
             </div>
         </section>
