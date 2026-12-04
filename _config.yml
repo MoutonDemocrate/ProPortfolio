@@ -5,7 +5,7 @@ email: laerian.bontinck@etu.inp-n7.fr
 description: I am currently looking for an internship ! Please contact me if my profile fits your needs.
   
 baseurl: # the subpath of your site, e.g. /blog
-url: # the base hostname & protocol for your site
+url: https://laerian.com # the base hostname & protocol for your site
 author: Laérian Bontinck
 street_address:
 city: Toulouse
