@@ -145,7 +145,7 @@
            sodipodi:role="line"
            id="tspan460"
            x="0"
-           y="0">Computer Science Student</tspan><tspan
+           y="0">Software Engineer</tspan><tspan
            sodipodi:role="line"
            x="0"
            y="6.4897499"
@@ -204,7 +204,7 @@
            sodipodi:role="line"
            x="0"
            y="7.5"
-           id="tspan1507">laerian.bontinck@etu.inp-n7.fr</tspan><tspan
+           id="tspan1507">linkedin.com/in/laérian</tspan><tspan
            sodipodi:role="line"
            x="0"
            y="15"
@@ -218,11 +218,11 @@
            sodipodi:role="line"
            id="tspan500"
            x="573.70239"
-           y="-804.8316">https://moutondemocrate.github.io/ProPortfolio/</tspan><tspan
+           y="-804.8316">https://laerian.com</tspan><tspan
            sodipodi:role="line"
            x="573.70239"
            y="-797.3316"
-           id="tspan2261">moutondemocrate.com</tspan></text><g
+           id="tspan2261">github.com/MoutonDemocrate</tspan></text><g
          id="g504"
          style="fill:#101010;fill-opacity:1"><g
            id="g506"
@@ -371,7 +371,7 @@
            id="tspan1782-1"
            x="154.63268"
            y="-113.27796"
-           style="text-align:center;text-anchor:middle">C2 Level</tspan><tspan
+           style="text-align:center;text-anchor:middle">C2 certified (2026)</tspan><tspan
            sodipodi:role="line"
            x="154.63268"
            y="-105.77796"
@@ -792,11 +792,11 @@
            sodipodi:role="line"
            id="tspan900"
            x="321"
-           y="-705.9953">From September 2023 to 2026.</tspan><tspan
+           y="-705.9953">From September 2023 to September 2026.</tspan><tspan
            sodipodi:role="line"
            x="321"
            y="-696.9953"
-           id="tspan6638">Computer Science Student.</tspan><tspan
+           id="tspan6638">Engineering degree in Computer Science.</tspan><tspan
            sodipodi:role="line"
            x="321"
            y="-687.9953"
@@ -810,7 +810,7 @@
            sodipodi:role="line"
            id="tspan6651"
            x="321"
-           y="-576.2995">From September 2022 to June 2023</tspan><tspan
+           y="-576.2995">Graduated in July 2021</tspan><tspan
            sodipodi:role="line"
            x="321"
            y="-567.2995"
@@ -818,11 +818,11 @@
            sodipodi:role="line"
            x="321"
            y="-558.2995"
-           id="tspan6655">Lyçée Queneau de Villeneuve-d'Ascq. France. (Final Year)</tspan><tspan
+           id="tspan6655">Lycée Queneau de Villeneuve-d'Ascq. France. (Final Year)</tspan><tspan
            sodipodi:role="line"
            x="321"
            y="-549.2995"
-           id="tspan6667">Lyçée Rostand de Roubaix. France (First and Second Year)</tspan></text><text
+           id="tspan6667">Lycée Rostand de Roubaix. France (First and Second Year)</tspan></text><text
          xml:space="preserve"
          transform="scale(1,-1)"
          style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6px;line-height:1.5;font-family:'Open Sans';-inkscape-font-specification:OpenSans;writing-mode:lr-tb;fill:#231f20;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -1525,7 +1525,7 @@
            sodipodi:role="line"
            x="188.22632"
            y="-332.81268"
-           id="tspan10">Passioned about my work</tspan><tspan
+           id="tspan10">Passionate about my work</tspan><tspan
            sodipodi:role="line"
            x="188.22632"
            y="-323.51266"
@@ -1582,7 +1582,7 @@
            id="tspan6669"
            sodipodi:role="line"
            x="188.21555"
-           y="-361.1908">02 Strenths</tspan></text><rect
+           y="-361.1908">02 Strengths</tspan></text><rect
          style="fill:#ffffff;stroke-width:0.791735"
          id="rect902"
          width="16.150063"
@@ -1633,7 +1633,7 @@
 </tspan><tspan
                x="351.54782"
                y="-418.04719"
-               id="tspan9">Established models to test the theory and verify hypotheses.
+               id="tspan9">Rust applications built to apply the theory and verify hypotheses.
 </tspan><tspan
                x="351.54782"
                y="-410.54719"
@@ -1641,10 +1641,10 @@
 </tspan><tspan
                x="351.54782"
                y="-403.04719"
-               id="tspan19">Note: this internship is underway and will end on September </tspan><tspan
+               id="tspan19">Cryptographic register and CBOM in the CycloneDX format, </tspan><tspan
                x="351.54782"
                y="-395.54719"
-               id="tspan20">15th, 2026</tspan></text></g><g
+               id="tspan20">benchmarks of RSA, ECDSA, ML-DSA and SLH-DSA.</tspan></text></g><g
            id="g82"
            inkscape:label="UdeS"
            transform="matrix(0.38704,0,0,0.38704,571.38666,289.73979)"><path
@@ -1697,7 +1697,7 @@
 </tspan><tspan
              x="395.22858"
              y="-490.50321"
-             id="tspan31">Independant Game Development Studio</tspan></text><image
+             id="tspan31">Independent Game Development Studio</tspan></text><image
            width="41.818848"
            height="41.818848"
            preserveAspectRatio="none"
@@ -1773,7 +1773,7 @@
 </tspan><tspan
              x="611.73279"
              y="-425.54719"
-             id="tspan77">Responsible of fronted of the admin side, made in Svelte</tspan></text><g
+             id="tspan77">Responsible for the admin-side frontend, made in Svelte</tspan></text><g
            id="layer1"
            transform="matrix(1.8738676,0,0,-1.8738676,133.73146,732.3723)"><path
              style="font-family:Guisol;-inkscape-font-specification:Guisol;fill-rule:evenodd;stroke-width:0.997565"
@@ -1808,11 +1808,11 @@
            y="-433.04718"><tspan
              x="611.73279"
              y="-433.04718"
-             id="tspan80">Schoolwork review Java framework  for teacher
+             id="tspan80">Java framework for automatic review of student code
 </tspan><tspan
              x="611.73279"
              y="-425.54719"
-             id="tspan81">Responsible of the architecture, documentation and Ada Language testing</tspan></text><image
+             id="tspan81">Responsible for the architecture, documentation and Ada language testing</tspan></text><image
            width="68.264305"
            height="20.479292"
            preserveAspectRatio="none"
@@ -2134,14 +2134,14 @@
            x="0"
            y="129.529"
            id="tspan87"><tspan
-             dx="0 0 0 0 0.55148888 0 0 0 0 0 0 0 0 0.55148697 0 0.55149078 0 0 0.55148697 0 0 0 0 0 0.55149078 0 0 0 0.55149078 0 0 0 0 0 0 0 0.55149841 0 0 0.55148315 0 0 0 0 0 0 0 0 0.55149841 0 0 0 0 0 0 0 0.55148315 0 0 0.55148315 0 0 0 0.55149841 0 0 0 0 0 0 0 0 0.55149841 0 0 0 0 0 0 0.55149841 0 0 0.55149841"
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan86">I'm Laérian, a 22 years old student in computer science at the ENSEEIHT School of Toulouse </tspan></tspan><tspan
+             id="tspan86">I'm Laérian, a software engineer who graduated from the ENSEEIHT School of Toulouse in
+</tspan></tspan><tspan
            x="0"
            y="139.529"
            id="tspan89"><tspan
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan88">in France. I specialise in object-oriented programming and software engineering.
+             id="tspan88">France. I specialise in software engineering, and I am looking for a full-time role here.
 </tspan></tspan><tspan
            x="0"
            y="149.529"
@@ -2152,20 +2152,20 @@
            x="0"
            y="159.529"
            id="tspan93"><tspan
-             dx="0 0 0.90166712 0 0 0 0 0 0 0 0.90166473 0 0 0.90166855 0 0 0 0 0 0 0 0.90166473 0 0 0 0 0.90166473 0 0 0 0 0 0.90167236 0 0 0 0 0 0 0 0 0 0.90167236 0 0 0.9016571 0 0 0 0.90167236 0 0 0 0 0 0 0 0 0.9016571 0 0 0 0 0 0.90167236 0 0 0 0 0 0 0 0 0.9016571 0 0 0.90168762 0 0 0 0.9016571 0 0 0 0.9016571 0 0 0.90168762 0 0 0.9016571"
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan92">I started my journey with shell scripting on the family's Linux computer at the age of 9, to </tspan></tspan><tspan
+             id="tspan92">I started my journey with shell scripting on the family's Linux computer at the age of 9,
+</tspan></tspan><tspan
            x="0"
            y="169.529"
            id="tspan95"><tspan
-             dx="0 0 0 0 0 0.22156715 0 0 0 0 0 0.22156906 0 0 0 0 0 0 0 0 0 0 0.22157288 0 0 0 0 0 0 0.22156525 0 0.22156525 0 0 0 0 0.22157288 0 0 0 0 0 0 0 0 0 0 0.22155762 0 0 0 0 0 0 0 0 0.22157288 0 0 0 0 0.22157288 0 0 0 0 0 0 0 0.22157288 0 0 0 0 0 0.22154236 0 0 0.22157288 0 0 0 0.22157288"
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan94">make small text-based games. I soon discovered Scratch, then Python, which is the language </tspan></tspan><tspan
+             id="tspan94">to make small text-based games. I soon discovered Scratch, then Python, which is still
+</tspan></tspan><tspan
            x="0"
            y="179.529"
            id="tspan97"><tspan
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan96">I now know the most. I since learned C++, C#, Java, and I am currently learning Ada and Rust.
+             id="tspan96">the language I know best. I since learned C++, C, C#, Java, Ada, GDScript and Rust.
 </tspan></tspan><tspan
            x="0"
            y="189.529"
@@ -2176,32 +2176,24 @@
            x="0"
            y="199.529"
            id="tspan101"><tspan
-             dx="0 0 0 0 0 0 0.44859886 0 0.44860077 0 0 0 0 0.44860077 0 0 0.44860077 0 0 0 0 0 0 0 0 0 0 0 0 0.44860077 0 0 0 0 0 0 0 0 0 0 0.4486084 0 0 0 0 0.44859314 0 0.44859314 0 0 0 0 0.4486084 0 0 0 0 0.44859314 0 0 0.4486084 0 0 0 0 0.44859314 0 0 0 0 0 0 0 0 0.44859314 0 0 0 0 0 0 0 0 0 0.44862366"
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan100">While I have no professional experience yet, I took part in many projects including Drehmal, </tspan></tspan><tspan
+             id="tspan100">I completed three internships: 3D reconstruction at the IRIT, creative director on a
+</tspan></tspan><tspan
            x="0"
            y="209.529"
            id="tspan103"><tspan
-             dx="0 0 0.50615549 0 0 0 0 0.50615501 0 0 0 0.50615692 0 0 0 0 0 0.50615692 0 0.50615692 0 0 0 0 0.50615692 0 0 0 0 0.50615692 0 0 0 0 0 0 0 0.50614929 0 0 0 0 0 0 0 0 0 0 0.50616455 0 0 0 0.50614929 0 0.50614929 0 0 0 0 0 0 0 0 0 0 0.50614929 0 0 0 0 0 0 0 0 0 0.50614929 0 0 0 0 0 0.50614929 0 0 0 0.50614929"
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan102">a game for which I have made models, animations and a standalone installer using the free </tspan></tspan><tspan
+             id="tspan102">narrative game at Lux Nova Studio, and my final year project with the Université de
+</tspan></tspan><tspan
            x="0"
            y="219.529"
-           id="tspan107"><tspan
-             dx="0 0 0 0 1.6417389 0 0 0 0 0 0 0 0 0 0 0 1.6417389 0 0 0 0 0 1.6417389"
-             style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan104">and open-source Godot Engine, </tspan><tspan
-             dx="1.6417389"
-             style="stroke:none"
-             id="tspan105">and</tspan><tspan
-             dx="0 1.6417389 0 0 0 1.6417389 0 0 0 0 1.6417389 0 0 0 0 0 0 0 0 1.6417389 0 1.6417389 0 0 0 0 1.6417389 0 0 0 0 0 0 0 1.6417236 0 1.6417542 0 0 0 0 1.6417389 0 0 0 0 0 0 0 1.6417389"
-             style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan106"> Lux Nova Studios, a game studios I help create, for </tspan></tspan><tspan
+           id="tspan107"><tspan style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'" id="tspan104">Sherbrooke and the Banque Nationale du Canada, on the post-quantum cryptography
+</tspan></tspan><tspan
            x="0"
            y="229.529"
            id="tspan109"><tspan
              style="font-family:'Open Sans';-inkscape-font-specification:'Open Sans'"
-             id="tspan108">which I was creative director of the first ever project of the studios.
+             id="tspan108">migration. I have also contributed to the open-source Godot Engine and to Drehmal.
 </tspan></tspan><tspan
            x="0"
            y="239.529"
